@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<log xes.version="1.0">
+
+<trace>
+<string key="concept:name" value="C1"/>
+<string key="customer_type" value="Regular"/>
+<int key="order_value" value="140"/>
+<string key="risk_level" value="Low"/>
+
+<event><string key="concept:name" value="Receive Order"/><date key="time:timestamp" value="2026-03-01T09:00:00"/><string key="org:resource" value="Alice"/></event>
+<event><string key="concept:name" value="Register Order"/><date key="time:timestamp" value="2026-03-01T09:02:00"/><string key="org:resource" value="Carol"/></event>
+<event><string key="concept:name" value="Validate Order"/><date key="time:timestamp" value="2026-03-01T09:05:00"/><string key="org:resource" value="Bob"/></event>
+<event><string key="concept:name" value="Check Inventory"/><date key="time:timestamp" value="2026-03-01T09:08:00"/><string key="org:resource" value="InventorySystem"/></event>
+<event><string key="concept:name" value="Pack Items"/><date key="time:timestamp" value="2026-03-01T09:20:00"/><string key="org:resource" value="Warehouse2"/></event>
+<event><string key="concept:name" value="Ship Order"/><date key="time:timestamp" value="2026-03-01T09:35:00"/><string key="org:resource" value="Courier1"/></event>
+<event><string key="concept:name" value="Send Invoice"/><date key="time:timestamp" value="2026-03-01T09:45:00"/><string key="org:resource" value="Finance"/></event>
+<event><string key="concept:name" value="Close Order"/><date key="time:timestamp" value="2026-03-01T10:00:00"/><string key="org:resource" value="System"/></event>
+</trace>
+
+<trace>
+<string key="concept:name" value="C2"/>
+<string key="customer_type" value="VIP"/>
+<int key="order_value" value="320"/>
+<string key="risk_level" value="Low"/>
+
+<event><string key="concept:name" value="Receive Order"/><date key="time:timestamp" value="2026-03-01T09:10:00"/><string key="org:resource" value="Carol"/></event>
+<event><string key="concept:name" value="Register Order"/><date key="time:timestamp" value="2026-03-01T09:12:00"/><string key="org:resource" value="Alice"/></event>
+<event><string key="concept:name" value="Validate Order"/><date key="time:timestamp" value="2026-03-01T09:15:00"/><string key="org:resource" value="Bob"/></event>
+<event><string key="concept:name" value="Manager Approval"/><date key="time:timestamp" value="2026-03-01T09:20:00"/><string key="org:resource" value="Manager2"/></event>
+<event><string key="concept:name" value="Check Inventory"/><date key="time:timestamp" value="2026-03-01T09:25:00"/><string key="org:resource" value="InventorySystem"/></event>
+<event><string key="concept:name" value="Pack Items"/><date key="time:timestamp" value="2026-03-01T09:40:00"/><string key="org:resource" value="Warehouse1"/></event>
+<event><string key="concept:name" value="Ship Order"/><date key="time:timestamp" value="2026-03-01T09:55:00"/><string key="org:resource" value="Courier2"/></event>
+<event><string key="concept:name" value="Close Order"/><date key="time:timestamp" value="2026-03-01T10:10:00"/><string key="org:resource" value="System"/></event>
+</trace>
+
+<trace>
+<string key="concept:name" value="C3"/>
+<string key="customer_type" value="Regular"/>
+<int key="order_value" value="850"/>
+<string key="risk_level" value="High"/>
+
+<event><string key="concept:name" value="Receive Order"/><date key="time:timestamp" value="2026-03-01T10:00:00"/><string key="org:resource" value="Dave"/></event>
+<event><string key="concept:name" value="Register Order"/><date key="time:timestamp" value="2026-03-01T10:02:00"/><string key="org:resource" value="Alice"/></event>
+<event><string key="concept:name" value="Validate Order"/><date key="time:timestamp" value="2026-03-01T10:05:00"/><string key="org:resource" value="Bob"/></event>
+<event><string key="concept:name" value="Fraud Check"/><date key="time:timestamp" value="2026-03-01T10:10:00"/><string key="org:resource" value="RiskTeam"/></event>
+<event><string key="concept:name" value="Manager Approval"/><date key="time:timestamp" value="2026-03-01T10:18:00"/><string key="org:resource" value="Manager1"/></event>
+<event><string key="concept:name" value="Check Inventory"/><date key="time:timestamp" value="2026-03-01T10:25:00"/><string key="org:resource" value="InventorySystem"/></event>
+<event><string key="concept:name" value="Pack Items"/><date key="time:timestamp" value="2026-03-01T10:40:00"/><string key="org:resource" value="Warehouse2"/></event>
+<event><string key="concept:name" value="Ship Order"/><date key="time:timestamp" value="2026-03-01T11:00:00"/><string key="org:resource" value="Courier1"/></event>
+<event><string key="concept:name" value="Send Invoice"/><date key="time:timestamp" value="2026-03-01T11:15:00"/><string key="org:resource" value="Finance"/></event>
+</trace>
+
+<trace>
+<string key="concept:name" value="C4"/>
+<string key="customer_type" value="Regular"/>
+<int key="order_value" value="90"/>
+<string key="risk_level" value="Low"/>
+
+<event><string key="concept:name" value="Receive Order"/><date key="time:timestamp" value="2026-03-01T10:20:00"/><string key="org:resource" value="Carol"/></event>
+<event><string key="concept:name" value="Register Order"/><date key="time:timestamp" value="2026-03-01T10:22:00"/><string key="org:resource" value="Alice"/></event>
+<event><string key="concept:name" value="Validate Order"/><date key="time:timestamp" value="2026-03-01T10:25:00"/><string key="org:resource" value="Bob"/></event>
+<event><string key="concept:name" value="Check Inventory"/><date key="time:timestamp" value="2026-03-01T10:30:00"/><string key="org:resource" value="InventorySystem"/></event>
+<event><string key="concept:name" value="Inventory Shortage"/><date key="time:timestamp" value="2026-03-01T10:32:00"/><string key="org:resource" value="InventorySystem"/></event>
+<event><string key="concept:name" value="Cancel Order"/><date key="time:timestamp" value="2026-03-01T10:35:00"/><string key="org:resource" value="Carol"/></event>
+</trace>
+
+<trace>
+<string key="concept:name" value="C5"/>
+<string key="customer_type" value="VIP"/>
+<int key="order_value" value="650"/>
+<string key="risk_level" value="High"/>
+
+<event><string key="concept:name" value="Receive Order"/><date key="time:timestamp" value="2026-03-01T11:00:00"/><string key="org:resource" value="Alice"/></event>
+<event><string key="concept:name" value="Register Order"/><date key="time:timestamp" value="2026-03-01T11:02:00"/><string key="org:resource" value="Carol"/></event>
+<event><string key="concept:name" value="Validate Order"/><date key="time:timestamp" value="2026-03-01T11:05:00"/><string key="org:resource" value="Bob"/></event>
+<event><string key="concept:name" value="Fraud Check"/><date key="time:timestamp" value="2026-03-01T11:10:00"/><string key="org:resource" value="RiskTeam"/></event>
+<event><string key="concept:name" value="Manager Approval"/><date key="time:timestamp" value="2026-03-01T11:18:00"/><string key="org:resource" value="Manager2"/></event>
+<event><string key="concept:name" value="Check Inventory"/><date key="time:timestamp" value="2026-03-01T11:25:00"/><string key="org:resource" value="InventorySystem"/></event>
+<event><string key="concept:name" value="Pack Items"/><date key="time:timestamp" value="2026-03-01T11:45:00"/><string key="org:resource" value="Warehouse1"/></event>
+<event><string key="concept:name" value="Ship Order"/><date key="time:timestamp" value="2026-03-01T12:05:00"/><string key="org:resource" value="Courier2"/></event>
+</trace>
+
+<trace>
+<string key="concept:name" value="C6"/>
+<string key="customer_type" value="Regular"/>
+<int key="order_value" value="280"/>
+<string key="risk_level" value="Low"/>
+
+<event><string key="concept:name" value="Receive Order"/><date key="time:timestamp" value="2026-03-01T11:20:00"/><string key="org:resource" value="Dave"/></event>
+<event><string key="concept:name" value="Register Order"/><date key="time:timestamp" value="2026-03-01T11:22:00"/><string key="org:resource" value="Alice"/></event>
+<event><string key="concept:name" value="Validate Order"/><date key="time:timestamp" value="2026-03-01T11:25:00"/><string key="org:resource" value="Bob"/></event>
+<event><string key="concept:name" value="Recheck Information"/><date key="time:timestamp" value="2026-03-01T11:30:00"/><string key="org:resource" value="Carol"/></event>
+<event><string key="concept:name" value="Validate Order"/><date key="time:timestamp" value="2026-03-01T11:34:00"/><string key="org:resource" value="Bob"/></event>
+<event><string key="concept:name" value="Check Inventory"/><date key="time:timestamp" value="2026-03-01T11:38:00"/><string key="org:resource" value="InventorySystem"/></event>
+<event><string key="concept:name" value="Pack Items"/><date key="time:timestamp" value="2026-03-01T11:50:00"/><string key="org:resource" value="Warehouse2"/></event>
+<event><string key="concept:name" value="Ship Order"/><date key="time:timestamp" value="2026-03-01T12:10:00"/><string key="org:resource" value="Courier1"/></event>
+</trace>
+
+<trace>
+<string key="concept:name" value="C7"/>
+<string key="customer_type" value="Regular"/>
+<int key="order_value" value="160"/>
+<string key="risk_level" value="High"/>
+
+<event><string key="concept:name" value="Receive Order"/><date key="time:timestamp" value="2026-03-01T12:00:00"/><string key="org:resource" value="Alice"/></event>
+<event><string key="concept:name" value="Register Order"/><date key="time:timestamp" value="2026-03-01T12:02:00"/><string key="org:resource" value="Carol"/></event>
+<event><string key="concept:name" value="Validate Order"/><date key="time:timestamp" value="2026-03-01T12:05:00"/><string key="org:resource" value="Bob"/></event>
+<event><string key="concept:name" value="Fraud Check"/><date key="time:timestamp" value="2026-03-01T12:10:00"/><string key="org:resource" value="RiskTeam"/></event>
+<event><string key="concept:name" value="Check Inventory"/><date key="time:timestamp" value="2026-03-01T12:18:00"/><string key="org:resource" value="InventorySystem"/></event>
+<event><string key="concept:name" value="Pack Items"/><date key="time:timestamp" value="2026-03-01T12:35:00"/><string key="org:resource" value="Warehouse1"/></event>
+<event><string key="concept:name" value="Ship Order"/><date key="time:timestamp" value="2026-03-01T12:55:00"/><string key="org:resource" value="Courier2"/></event>
+</trace>
+
+<trace>
+<string key="concept:name" value="C8"/>
+<string key="customer_type" value="VIP"/>
+<int key="order_value" value="420"/>
+<string key="risk_level" value="Low"/>
+
+<event><string key="concept:name" value="Receive Order"/><date key="time:timestamp" value="2026-03-01T12:20:00"/><string key="org:resource" value="Carol"/></event>
+<event><string key="concept:name" value="Register Order"/><date key="time:timestamp" value="2026-03-01T12:22:00"/><string key="org:resource" value="Alice"/></event>
+<event><string key="concept:name" value="Validate Order"/><date key="time:timestamp" value="2026-03-01T12:25:00"/><string key="org:resource" value="Bob"/></event>
+<event><string key="concept:name" value="Manager Approval"/><date key="time:timestamp" value="2026-03-01T12:30:00"/><string key="org:resource" value="Manager1"/></event>
+<event><string key="concept:name" value="Check Inventory"/><date key="time:timestamp" value="2026-03-01T12:35:00"/><string key="org:resource" value="InventorySystem"/></event>
+<event><string key="concept:name" value="Pack Items"/><date key="time:timestamp" value="2026-03-01T12:50:00"/><string key="org:resource" value="Warehouse2"/></event>
+<event><string key="concept:name" value="Ship Order"/><date key="time:timestamp" value="2026-03-01T13:05:00"/><string key="org:resource" value="Courier1"/></event>
+</trace>
+
+<trace>
+<string key="concept:name" value="C9"/>
+<string key="customer_type" value="Regular"/>
+<int key="order_value" value="710"/>
+<string key="risk_level" value="Low"/>
+
+<event><string key="concept:name" value="Receive Order"/><date key="time:timestamp" value="2026-03-01T13:00:00"/><string key="org:resource" value="Alice"/></event>
+<event><string key="concept:name" value="Register Order"/><date key="time:timestamp" value="2026-03-01T13:02:00"/><string key="org:resource" value="Carol"/></event>
+<event><string key="concept:name" value="Validate Order"/><date key="time:timestamp" value="2026-03-01T13:05:00"/><string key="org:resource" value="Bob"/></event>
+<event><string key="concept:name" value="Manager Approval"/><date key="time:timestamp" value="2026-03-01T13:10:00"/><string key="org:resource" value="Manager2"/></event>
+<event><string key="concept:name" value="Check Inventory"/><date key="time:timestamp" value="2026-03-01T13:18:00"/><string key="org:resource" value="InventorySystem"/></event>
+<event><string key="concept:name" value="Pack Items"/><date key="time:timestamp" value="2026-03-01T13:35:00"/><string key="org:resource" value="Warehouse1"/></event>
+<event><string key="concept:name" value="Ship Order"/><date key="time:timestamp" value="2026-03-01T13:55:00"/><string key="org:resource" value="Courier2"/></event>
+</trace>
+
+<trace>
+<string key="concept:name" value="C10"/>
+<string key="customer_type" value="Regular"/>
+<int key="order_value" value="110"/>
+<string key="risk_level" value="Low"/>
+
+<event><string key="concept:name" value="Receive Order"/><date key="time:timestamp" value="2026-03-01T13:20:00"/><string key="org:resource" value="Dave"/></event>
+<event><string key="concept:name" value="Register Order"/><date key="time:timestamp" value="2026-03-01T13:22:00"/><string key="org:resource" value="Alice"/></event>
+<event><string key="concept:name" value="Validate Order"/><date key="time:timestamp" value="2026-03-01T13:25:00"/><string key="org:resource" value="Bob"/></event>
+<event><string key="concept:name" value="Check Inventory"/><date key="time:timestamp" value="2026-03-01T13:30:00"/><string key="org:resource" value="InventorySystem"/></event>
+<event><string key="concept:name" value="Pack Items"/><date key="time:timestamp" value="2026-03-01T13:45:00"/><string key="org:resource" value="Warehouse2"/></event>
+<event><string key="concept:name" value="Ship Order"/><date key="time:timestamp" value="2026-03-01T14:05:00"/><string key="org:resource" value="Courier1"/></event>
+<event><string key="concept:name" value="Send Invoice"/><date key="time:timestamp" value="2026-03-01T14:20:00"/><string key="org:resource" value="Finance"/></event>
+<event><string key="concept:name" value="Close Order"/><date key="time:timestamp" value="2026-03-01T14:30:00"/><string key="org:resource" value="System"/></event>
+</trace>
+
+</log>
